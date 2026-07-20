@@ -2,7 +2,7 @@ using System;
 
 namespace ScriptureMemorizer
 {
-    /* 
+    /* BRADY DISLA MARTINEZ
      * EXCEEDING REQUIREMENTS / CREATIVITY SHOWCASE:
      * 1. Specific Target Scripture: Configured the program to use Helaman 5:12 in English, 
      *    handling its complete multi-clause structure smoothly.
