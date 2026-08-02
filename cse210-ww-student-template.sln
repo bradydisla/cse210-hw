@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.5.002.0
+VisualStudioVersion = 17.5.2.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "week01", "week01", "{7D98D489-4D78-4660-B2EC-D9514D3AF13D}"
 EndProject
@@ -17,9 +17,9 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Exercise1", "week01\Exercis
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "week06", "week06", "{EDE0D969-8D2A-42D4-ACF6-2B8D4AD5A0C5}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Shapes", "week06\Shapes\Shapes.csproj", "{9340ED8D-0E10-4C19-8765-442744CF2BFE}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Shapes", "week05\Mindfulness\week06\Shapes\Shapes.csproj", "{9340ED8D-0E10-4C19-8765-442744CF2BFE}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EternalQuest", "week06\EternalQuest\EternalQuest.csproj", "{249D5C4B-0D54-4790-9131-02EBA89C96F0}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EternalQuest", "week05\Mindfulness\week06\EternalQuest\EternalQuest.csproj", "{249D5C4B-0D54-4790-9131-02EBA89C96F0}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "week07", "week07", "{8A41528E-2578-42D0-8D2F-3D0A560B8F9F}"
 EndProject
